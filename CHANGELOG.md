@@ -12,6 +12,28 @@ Toutes les ressources OPW s'appellent désormais GN_*. **Aucun alias : les ancie
 - `GN_Fuel` désigne l'ex-opw_fuel. L'ancien script GN_Fuel n'est plus pris en charge, ni ses niveaux en litres.
 - `opw_notif`, `opw_location` et `opw_minimap` ne sont plus détectés.
 
+## Nouvelles ressources et mises à jour du 01/12/2026
+
+**Nouvelles ressources**
+
+- **GN_Notify 1.0.0** : notifications en toasts à thèmes, contenu riche (codes couleur GTA, icônes, images), sons GTA, réglages par joueur, interception des notifications des autres scripts (ox_lib, ESX), panel `/notifadmin`, API.
+- **GN_Weather 1.1.0** : météo et heure par région (ville, côte, désert, Mont Chiliad, Cayo Perico), saisons calées sur le vrai calendrier, cycle jour et nuit réglable, neige au sol, sol mouillé, brouillard, vent et vagues, événements extrêmes, température ressentie, API, version lite.
+- **GN_Radio 1.1.0** : talkie-walkie sur pma-voice, fréquences libres et réservées par métier, portée et grésillement, scanner, brouilleur, bouton d'urgence vers le dispatch, radio FM, API, version lite.
+- **GN_Needs 1.0.0** : faim, soif, stress, fatigue, hygiène et vessie gérés par le serveur, compatibles esx_status et esx_basicneeds, effets à l'écran, distributeurs, douches publiques et toilettes, API.
+- **GN_AutoEcole 1.0.0** : code de la route, examens de conduite, bateau et pilotage, leçons avec un moniteur joueur, stage de récupération de points, application lb-phone, panel `/autoecoleadmin`, API.
+
+**Mises à jour**
+
+- **GN_Bridge 1.9.1** : GN_Notify détecté en premier pour les notifications (1.8.0), GN_Needs en premier pour la faim et la soif de `GN.Status` (1.9.0) ; GN_Needs, GN_Radio, GN_Weather et GN_AutoEcole reconnues parmi les ressources GN.
+- **GN_Ambulance 1.5.0** : avec GN_Weather, température du patient dans la fiche, hypothermie et coup de chaleur, gestes Réchauffer et Rafraîchir.
+- **GN_Clothing 1.18.0** : chaleur de chaque vêtement, réglable par modèle et lue par GN_Weather (export `GetWarmth`, migration 11) ; météo de GN_Weather mise en pause pendant la scène de connexion (1.17.1).
+- **GN_Customs 1.32.0** : pneus été, hiver ou toutes saisons et adhérence selon la route avec GN_Weather, batterie et carrosserie au carnet d'entretien, usure selon la météo (1.31.0) ; option « Radio de bord » pour GN_Radio (1.32.0).
+- **GN_Housing 1.11.0** : météo de GN_Weather mise en pause dans les intérieurs IPL (1.10.1) ; lit et douche reliés à GN_Needs (fatigue, hygiène).
+- **GN_Identity 1.4.0** : API 1.2.0, preuve d'examen donnée par GN_AutoEcole pour obtenir le permis.
+- **GN_MDT 1.3.0** : fréquence radio des patrouilles et bouton d'urgence de GN_Radio au dispatch.
+- **GN_News 1.2.0** : export `PublishSystemArticle`, pour qu'une ressource publie un article seule (bulletin météo de GN_Weather).
+- **GN_Vigneron 1.1.1** : climat à la parcelle avec GN_Weather (gel, grêle, note du millésime).
+
 ## GN_Vigneron 1.0.3 (24/11/2026)
 
 - Correctif : on passait à travers les fûts posés sur le chantier de la cave ; ils sont maintenant posés à leur place avec leur collision.
