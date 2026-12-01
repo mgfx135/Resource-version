@@ -16,7 +16,7 @@ Toutes les ressources OPW s'appellent désormais GN_*. **Aucun alias : les ancie
 
 **Nouvelle ressource**
 
-- **GN_Society 1.3.0** : socle RH commun des ressources GN. Sociétés des jobs, jobs et grades créés en jeu, droits par grade, bureau du patron (équipe, avertissements, notes internes, candidatures), service et pointeuse, salaires payés par la société, coffres par grade, application lb-phone « Entreprise », API publique. Elle remplace esx_society et esx_service, et répond à leur place aux scripts qui les appellent.
+- **GN_Society 1.3.1** : socle RH commun des ressources GN. Sociétés des jobs, jobs et grades créés en jeu, droits par grade, bureau du patron (équipe, avertissements, notes internes, candidatures), service et pointeuse, salaires payés par la société, coffres par grade, application lb-phone « Entreprise », API publique. Elle remplace esx_society et esx_service, et répond à leur place aux scripts qui les appellent. La 1.3.1 corrige une erreur à la déconnexion d'un joueur en service.
 
 **Ressources reliées à GN_Society**
 
