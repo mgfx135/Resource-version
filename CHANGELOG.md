@@ -12,6 +12,23 @@ Toutes les ressources OPW s'appellent désormais GN_*. **Aucun alias : les ancie
 - `GN_Fuel` désigne l'ex-opw_fuel. L'ancien script GN_Fuel n'est plus pris en charge, ni ses niveaux en litres.
 - `opw_notif`, `opw_location` et `opw_minimap` ne sont plus détectés.
 
+## GN_Society et mises à jour du 01/12/2026 (bis)
+
+**Nouvelle ressource**
+
+- **GN_Society 1.3.0** : socle RH commun des ressources GN. Sociétés des jobs, jobs et grades créés en jeu, droits par grade, bureau du patron (équipe, avertissements, notes internes, candidatures), service et pointeuse, salaires payés par la société, coffres par grade, application lb-phone « Entreprise », API publique. Elle remplace esx_society et esx_service, et répond à leur place aux scripts qui les appellent.
+
+**Ressources reliées à GN_Society**
+
+- **GN_Police 1.21.0, GN_Ambulance 1.6.0, GN_Restaurant 1.25.0, GN_Taxi 1.3.0, GN_Vigneron 1.2.0** : prise et fin de service déclarées à GN_Society (heures comptées, salaires payés en service) ; embauche, grade, renvoi et prime du tableau du patron passent par elle.
+- **GN_Dealership 1.8.0** : service des vendeurs déclaré à GN_Society.
+- **GN_Customs 1.33.0, GN_MDT 1.4.0, GN_News 1.3.0** : embauche, grade, renvoi et prime passent par GN_Society ; GN_MDT affiche aussi les heures de la pointeuse.
+- **GN_Bridge 1.12.0** : `GN.Framework.SetDuty` (état en service sans changer de job) et `GN.Framework.SetPaycheck` (couper la paie automatique du framework) ; quand esx_society est arrêté, les sociétés sont déclarées à GN_Society.
+
+**Autre**
+
+- **GN_Clothing 1.19.0** : lieux placés et déplacés en caméra libre depuis le panel, métier des vestiaires choisi dans la liste des jobs.
+
 ## Nouvelles ressources et mises à jour du 01/12/2026
 
 **Nouvelles ressources**
